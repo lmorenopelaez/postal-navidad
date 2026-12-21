@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#091928">
+<meta name="description" content="Una felicitación navideña mágica del IES Trinidad Arroyo. Agita el móvil y deja que nieve.">
+<title>Feliz Navidad · IES Trinidad Arroyo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<main>
+<header>
+<p class="identity"><span>✦</span> IES TRINIDAD ARROYO <span>✦</span></p>
+<h1>Feliz Navidad</h1>
+<p class="subtitle">y un próspero 2027</p>
+</header>
+<section class="ornament" aria-label="Bola de nieve navideña del instituto">
+<button class="globe" id="globe" aria-label="Agitar la bola de nieve" type="button">
+<div class="inner">
+<div class="night"></div>
+<div class="moon"></div>
+<div class="small-stars" aria-hidden="true">✦　　·　　✧<br>　 ·　　　✦　　　 ·</div>
+<div class="photo"></div>
+<div class="snowbank back"></div>
+<div class="snowbank front"></div>
+<div class="tree t1"><i></i><i></i><i></i><b>✦</b></div>
+<div class="tree t2"><i></i><i></i><i></i><b>✦</b></div>
+<div class="glints"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="glass"></div>
+</div>
+</button>
+<div class="collar"></div>
+<div class="pedestal"><div class="plate"><span>✧</span> Trinidad Arroyo <span>✧</span></div></div>
+<div class="foot"></div>
+</section>
+<div class="controls">
+<p id="hint" aria-live="polite">Toca para activar la magia y después agita tu móvil.</p>
+<button class="activate" id="activate" type="button"><span class="spark">❄</span> <span id="actionText">Activar la magia</span></button>
+<button id="sound" class="sound" type="button" aria-pressed="false" aria-label="Silenciar música" hidden>♪ <span>Música activada</span></button>
+</div>
+<footer>Que estas fiestas estén llenas de ilusión, paz y buenos momentos.</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
